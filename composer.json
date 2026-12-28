@@ -1,5 +1,5 @@
 {
-    "name": "codewithsushil/supabase-auth",
+    "name": "supabase-php/supabase-auth",
     "description": "A Guzzle-powered PHP client for the Supabase Auth REST API.",
     "type": "library",
     "license": "MIT",
