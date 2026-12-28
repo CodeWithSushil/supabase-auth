@@ -1,2 +1,2 @@
-# supabase-auth
+## Supabase Auth
 Supabase Authentication
