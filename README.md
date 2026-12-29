@@ -11,7 +11,7 @@ A Guzzle-powered client for the Supabase Auth REST API.
 ## Installation
 
 ```sh
-composer require codewithsushil/supabase-auth
+composer require supabase-php/supabase-auth
 ```
 
 ## Usage
