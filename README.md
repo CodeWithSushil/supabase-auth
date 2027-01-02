@@ -4,7 +4,7 @@ A Guzzle-powered client for the Supabase Auth REST API.
 
 ## Requirements
 
-- PHP 8.1+
+- PHP 8.2+
 - Composer
 - A Supabase project URL and API key
 
